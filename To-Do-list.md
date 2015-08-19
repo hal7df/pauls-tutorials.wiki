@@ -1,7 +1,7 @@
 When you finish a task, edit this page and replace the white space between the square brackets next to the task with an 'x'.
 
 * [ ] Write CSS for mobile devices
-  * [ ] Front-page selector interface
+  * [x] Front-page selector interface
   * [ ] Navigation
   * [ ] Text formatting
 * [x] Get a GitHub Pages reference implementation going (you should just be able to branch master into a `gh-pages` branch
